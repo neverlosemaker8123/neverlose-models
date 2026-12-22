@@ -1,0 +1,3 @@
+# id|label|fpv
+wolf_hitler|Hitler|1
+
