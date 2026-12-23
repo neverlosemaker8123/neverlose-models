@@ -1,3 +1,7 @@
 # id|label|fpv
 wolf_hitler|Hitler|1
 tung_tung_sahur|Tung Tung Tung Sahur|1
+phoenix|Phoenix|1
+professional_miami|Professional Miami|1
+sas_blue|SAS Blue|1
+charlie_kirk|Charlie Kirk|1
